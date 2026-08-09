@@ -205,7 +205,7 @@ hello('world')
 
 ```markdown
 [百度](https://www.baidu.com)
-[本仓库 README](https://github.com/LLLike27/markdown/README.md)
+[本仓库 README](https://github.com/LLLike27/markdown/blob/main/README.md)
 [跳转到 Gitee](https://gitee.com "Gitee 官网")
 
 ![个人头像](./images/avatar.png "头像")
@@ -214,6 +214,7 @@ hello('world')
 **效果:**
 
 [百度](https://www.baidu.com)
+[本仓库 README](https://github.com/LLLike27/markdown/blob/main/README.md)
 [跳转到 Gitee](https://gitee.com "Gitee 官网")
 
 ![个人头像](https://p9-passport.byteacctimg.com/img/user-avatar/d90e2fa9e1951dbca59e650380e0e8f0~60x60.png "头像")
